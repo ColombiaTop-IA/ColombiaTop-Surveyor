@@ -1,23 +1,38 @@
-TERMINOS DE USO Y LICENCIA — COLOMBIA TOP SURVEYOR
+TERMINOS DE USO, LICENCIA Y DESCARGO DE RESPONSABILIDAD — COLOMBIA TOP SURVEYOR
 Copyright (c) 2026 Colombia Top (Emilio Suaza Prieto). Todos los derechos reservados.
 
 1. PROPIEDAD INTELECTUAL
    Este software (plugin ColombiaTopSurveyor para Autodesk Civil 3D 2027, incluyendo
-   los comandos EXPSURVEYOR y EXPSURVEYOR_V16, sus binarios y documentacion) es obra
-   original protegida por la normativa colombiana de derechos de autor y tratados
+   los comandos EXPSURVEYOR y EXPSURVEYOR_V16, sus binarios, guias y documentacion) es
+   obra original protegida por la normativa colombiana de derechos de autor y tratados
    internacionales. NO se distribuye bajo licencia MIT ni codigo abierto.
 
-2. LICENCIA DE USO
+2. LICENCIA DE USO Y ACEPTACION
    Se concede una licencia personal, intransferible y vinculada al identificador de
-   equipo (HWID) activada mediante llave firmada emitida por Colombia Top.
+   equipo (HWID) activada mediante llave firmada emitida por Colombia Top. Al descargar,
+   solicitar llave, activar o utilizar el software, el usuario declara haber leido y
+   aceptado expresamente estos Terminos y el Descargo de Responsabilidad.
 
 3. RESTRICCIONES
    Queda prohibida la ingenieria inversa, descompilacion, modificacion, eliminacion
    del mecanismo de licenciamiento, redistribucion comercial o reventa sin autorizacion
    escrita de Colombia Top.
 
-4. EXENCION DE RESPONSABILIDAD
-   El usuario es responsable de verificar en campo y contra su diseno en Civil 3D las
-   coordenadas, cotas y taludes exportados antes de ejecutar obra.
+4. DESCARGO DE RESPONSABILIDAD TECNICA («TAL CUAL»)
+   - Herramienta de apoyo: agiliza la exportacion, pero NO reemplaza el criterio del
+     topografo/ingeniero ni el control de calidad antes de replantear.
+   - Verificacion obligatoria: el usuario debe contrastar puntos de control, sistema
+     CTM12 (EPSG:9377), alturas (elipsoidal h vs. ortometrica H), peraltes, sobreanchos,
+     taludes y estructuras especiales (muros, puentes, drenajes) contra Civil 3D antes de
+     ejecutar obra.
+   - Independencia de terceros: Colombia Top no esta afiliado ni respaldado por Autodesk
+     (Civil 3D) ni por los desarrolladores de Surveyor / ApeSurvey. Futuras actualizaciones
+     de terceros pueden modificar formatos sin previo aviso.
+   - Limite de responsabilidad: Colombia Top no responde por danos en obra, perdidas de
+     datos ni errores derivados de disenos incompletos o mala configuracion del equipo.
+
+5. PRIVACIDAD DEL HWID Y CORREO
+   El codigo HWID y el correo suministrados se utilizan unicamente para emitir, vincular
+   y dar soporte a la licencia solicitada.
 
 Soporte y llaves gratuitas: https://wa.me/573023853642
