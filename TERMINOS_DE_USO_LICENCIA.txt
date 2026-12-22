@@ -1,0 +1,23 @@
+TERMINOS DE USO Y LICENCIA — COLOMBIA TOP SURVEYOR
+Copyright (c) 2026 Colombia Top (Emilio Suaza Prieto). Todos los derechos reservados.
+
+1. PROPIEDAD INTELECTUAL
+   Este software (plugin ColombiaTopSurveyor para Autodesk Civil 3D 2027, incluyendo
+   los comandos EXPSURVEYOR y EXPSURVEYOR_V16, sus binarios y documentacion) es obra
+   original protegida por la normativa colombiana de derechos de autor y tratados
+   internacionales. NO se distribuye bajo licencia MIT ni codigo abierto.
+
+2. LICENCIA DE USO
+   Se concede una licencia personal, intransferible y vinculada al identificador de
+   equipo (HWID) activada mediante llave firmada emitida por Colombia Top.
+
+3. RESTRICCIONES
+   Queda prohibida la ingenieria inversa, descompilacion, modificacion, eliminacion
+   del mecanismo de licenciamiento, redistribucion comercial o reventa sin autorizacion
+   escrita de Colombia Top.
+
+4. EXENCION DE RESPONSABILIDAD
+   El usuario es responsable de verificar en campo y contra su diseno en Civil 3D las
+   coordenadas, cotas y taludes exportados antes de ejecutar obra.
+
+Soporte y llaves gratuitas: https://wa.me/573023853642

@@ -1,0 +1,45 @@
+======================================================================
+  GUÍA RÁPIDA — APESURVEY v16 (SIN /Bingce/ Y SIN NOMBRES EN CHINO)
+======================================================================
+
+En ApeSurvey v16 ya no se usan carpetas dentro de /Bingce/ para agregar
+obras nuevas de forma repetitiva. Usa siempre archivos independientes:
+
+1. COPIA LA CARPETA EN CUALQUIER LUGAR DEL CELULAR
+   Por ejemplo Descargas/ (no necesitas /Bingce/).
+
+2. CREA LA NUEVA VÍA (no borra tus vías anteriores)
+   PARÁMETROS -> gestión de línea -> NUEVO
+   - Elige "Método de elementos de línea" (recomendado, exacto).
+   - ADVERTENCIA: NO uses LandXML para importar rasantes en v16 porque
+     descarta las curvas verticales parabólicas.
+
+3. IMPORTA LOS 3 EXCEL (.xls) EN ORDEN
+   - curva plana -> IMPORTAR -> Surveyor Excel (.xls) -> 1_Curva_Plana.xls
+   - curva vertical -> IMPORTAR -> Surveyor Excel (.xls) -> 2_Curva_Vertical.xls
+   - sección transversal -> IMPORTAR -> Parámetros de ensanchamiento de
+     súper altura de placa Excel (.xls) -> 3_Seccion_Peralte_Sobreancho.xls
+     (esto llena placas, peraltes y sobreanchos automáticamente)
+
+4. IMPORTA LOS TALUDES CON DXF ("IMPORTAR CAD", 1 TOQUE POR PLANTILLA)
+   Ruta: PARÁMETROS -> Biblioteca de sección lateral
+   - Abre la pestaña "Corte" o "Relleno" indicada en GUIA_CARGA_V16.txt.
+   - Toca "+", crea el nombre (puedes usar Corte_1 o un nombre corto como C1).
+   - Entra a la plantilla -> "IMPORTAR CAD" -> "SEGURO" -> elige el .dxf
+     de 5_Taludes_CAD/ -> confirma escala 1:1.
+   - Requisitos del DXF si haces uno propio en AutoCAD:
+     ASCII R12 (AC1009), solo lado derecho (+X), origen (0,0), polilíneas
+     EXPLOTADAS en entidades LINE individuales, escala 1:1 (metros).
+
+5. ASIGNA LOS RANGOS EN "COINCIDENCIA LATERAL"
+   Copia los rangos desde GUIA_CARGA_V16.txt en las 4 pestañas:
+   - Relleno izquierdo
+   - Corte izquierdo
+   - Tipo de prisma  <-- (OJO: en v16 español significa "Relleno derecho")
+   - Corte derecho
+
+6. REPLANTEO EN CAMPO
+   Usa PROGR... -> "Replanteo de lado común" en modo "automático" (o L.S. / R.S.).
+   v16 espeja automáticamente los taludes DXF derechos en el lado izquierdo.
+   (El icono vecino "Replanteo de pendientes" es para taludes libres entre
+    dos puntos N/E/Z.)

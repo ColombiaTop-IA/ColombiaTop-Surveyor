@@ -1,0 +1,23 @@
+======================================================================
+  GUÍA RÁPIDA — SURVEYOR v12.4.8 (FLUJO CLÁSICO /Bingce/)
+======================================================================
+
+1. En el celular, abre Surveyor v12.4.8 y crea tu proyecto configurando
+   el sistema de coordenadas CTM12 (ver GUIA_CTM12_COLOMBIA.txt).
+
+2. Copia la carpeta de tu vía exportada con el botón "Exportar Surveyor"
+   (EXPSURVEYOR) dentro de:
+     Almacenamiento interno / Bingce / Surveyor / <TuProyecto> / <NombreVia> /
+
+   Deben quedar los 8 pares de archivos oficiales (.xls BIFF8 + .txt UTF-8).
+
+3. Abre Surveyor v12.4.8 -> menú lateral izquierdo ->
+   "Update Database" -> "CONFIRM".
+
+4. Cierra por completo y vuelve a abrir Surveyor v12.4.8.
+   Toda la vía (eje, rasante, sección, peraltes, sobreanchos, taludes y
+   puntos de control) quedará cargada en un solo toque.
+
+5. Nota de seguridad: si editas un solo módulo manualmente en el celular
+   y guardas, Surveyor sobrescribe los demás .xls con lo que tenga en su
+   base interna; haz respaldo antes de mezclar cambios manuales.

@@ -1,0 +1,22 @@
+======================================================================
+  PARÁMETROS OFICIALES CTM12 PARA SURVEYOR / APESURVEY (COLOMBIA)
+  Marco: MAGNA-SIRGAS Origen Nacional Único (Res. IGAC 471/2020 y 529/2020)
+======================================================================
+
+EPSG              : 9377
+Elipsoide         : GRS80
+Latitud origen    : 4° 00' 00" N   (4.0)
+Longitud central  : 73° 00' 00" W  (-73.0)
+Falso Norte (X)   : 2000000.0 m
+Falso Este (Y)    : 5000000.0 m
+Factor de escala  : 0.9992
+
+CONVENCIÓN EN SURVEYOR / APESURVEY
+  X = Norte (metros)
+  Y = Este  (metros)
+  H = Cota  (metros)
+
+IMPORTANTE SOBRE ALTURAS
+  - GNSS / GPS entrega altura elipsoidal (h).
+  - La altura nivelada u ortométrica es H = h - N, donde N es la ondulación
+    geoidal oficial (GEOCOL2004 / QGeoidCOL2023).
