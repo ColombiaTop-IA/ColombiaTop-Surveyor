@@ -1,7 +1,7 @@
 # Descargo de Responsabilidad y Aviso Legal — Colombia Top
 
 **Última actualización:** 21 de diciembre de 2026  
-**Titular:** **Colombia Top** (Emilio Suaza Prieto)  
+**Titular:** **Colombia Top**  
 **Contacto oficial:** https://wa.me/573023853642
 
 > Al descargar, solicitar una llave de activación, instalar, activar en Civil 3D o utilizar los botones, archivos, guías o videos de **Colombia Top** (incluyendo **Exportar Surveyor v12.4.8**, **Exportar ApeSurvey v16** y **Colombia Top AI Studio**), declaras haber leído y aceptado expresamente este descargo de responsabilidad y los [`TERMINOS_DE_USO_LICENCIA.txt`](TERMINOS_DE_USO_LICENCIA.txt).

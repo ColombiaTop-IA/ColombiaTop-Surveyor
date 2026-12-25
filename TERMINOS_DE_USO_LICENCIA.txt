@@ -1,5 +1,5 @@
 TERMINOS DE USO, LICENCIA Y DESCARGO DE RESPONSABILIDAD — COLOMBIA TOP SURVEYOR
-Copyright (c) 2026 Colombia Top (Emilio Suaza Prieto). Todos los derechos reservados.
+Copyright (c) 2026 Colombia Top. Todos los derechos reservados.
 
 1. PROPIEDAD INTELECTUAL
    Este software (plugin ColombiaTopSurveyor para Autodesk Civil 3D 2027, incluyendo

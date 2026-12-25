@@ -49,4 +49,4 @@ Al descargar, solicitar llave o activar el software, aceptas íntegramente:
 
 ---
 
-© 2026 **Colombia Top** (Emilio Suaza Prieto). Todos los derechos reservados.
+© 2026 **Colombia Top**. Todos los derechos reservados.
